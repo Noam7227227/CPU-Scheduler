@@ -1,0 +1,5 @@
+P1,Kernel Task A,3,4,20
+P2,Kernel Task B,3,2,10
+P3,User Interface Thread,3,2,40
+P4,Disk Writer I/O,5,1,10
+P5,Network Daemon,15,3,30
